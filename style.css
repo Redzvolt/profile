@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color: #eeeeee;
+  color: #000e8f;
+  font-family: "Noto Serif", serif;
+}
+
+.container {
+  width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: light;
+}
+
+.cards {
+  background-color: #fefefe;
+  box-shadow: 0 0 3px #cccccc;
+  margin: 12px;
+  padding-bottom: 24px;
+}
+
+.border-radius {
+  border-radius: 10px;
+}
+
+p {
+  padding: 12px;
+}
+
+h1, h2 {
+  font-family: "Noto Serif", serif;
+  padding: 12px 0;
+}
+
+img {
+  border-radius: 100%;
+}
+
+a {
+  color: #850000;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #090085;
+}
+
+.btn {
+  border: 2px solid #540061;
+  background-color: #540061;
+  color: #eeeeee;
+  padding: 12px;
+}
+
+.btn:hover {
+  background-color: #090085;
+  border-color: #090085;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 90%;
+  }
+}
